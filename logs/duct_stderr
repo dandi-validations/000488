@@ -1,0 +1,75 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 03:33:22,790 [    INFO] Validating 43 files
+2026-12-13 03:34:06,470 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:34:07,796 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:34:07,805 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:34:07,818 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:34:08,410 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:34:08,447 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:34:08,456 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:34:08,527 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:34:37,255 [    INFO] [1/43] sub-437813/sub-437813_ses-847488858_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:34:38,554 [    INFO] [2/43] sub-438097/sub-438097_ses-830149321_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:34:39,720 [    INFO] [3/43] sub-437812/sub-437812_ses-847488960_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:34:39,867 [    INFO] [4/43] sub-437812/sub-437812_ses-848089631_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:34:40,279 [    INFO] [5/43] sub-438097/sub-438097_ses-830764081_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:34:40,315 [    INFO] [6/43] sub-440208/sub-440208_ses-20190313T174911_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:34:40,668 [    INFO] [7/43] sub-438097/sub-438097_ses-832175186_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:34:40,787 [    INFO] [8/43] sub-440208/sub-440208_ses-837081368_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:35:40,151 [    INFO] [9/43] sub-438382/sub-438382_ses-834009644_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:35:43,277 [    INFO] [10/43] sub-438382/sub-438382_ses-835972901_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:35:43,607 [    INFO] [11/43] sub-438382/sub-438382_ses-833145852_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:35:45,912 [    INFO] [12/43] sub-439885/sub-439885_ses-837174181_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:35:47,004 [    INFO] [13/43] sub-440299/sub-440299_ses-833870314_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:35:47,061 [    INFO] [14/43] sub-440299/sub-440299_ses-836464549_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:35:47,120 [    INFO] [15/43] sub-440299/sub-440299_ses-833016683_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:35:47,204 [    INFO] [16/43] sub-440299/sub-440299_ses-837094917_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:36:44,612 [    INFO] [17/43] sub-439885/sub-439885_ses-833225602_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:36:47,622 [    INFO] [18/43] sub-439885/sub-439885_ses-836099240_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:36:48,521 [    INFO] [19/43] sub-439885/sub-439885_ses-836665934_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:36:50,519 [    INFO] [20/43] sub-438378/sub-438378_ses-830149483_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:36:51,086 [    INFO] [21/43] sub-438378/sub-438378_ses-830766957_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:36:51,854 [    INFO] [22/43] sub-438378/sub-438378_ses-831764403_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:36:52,813 [    INFO] [23/43] sub-438378/sub-438378_ses-829524157_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:36:53,265 [    INFO] [24/43] sub-432373/sub-432373_ses-815987594_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:37:47,620 [    INFO] [25/43] sub-432373/sub-432373_ses-812785966_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:37:51,035 [    INFO] [26/43] sub-432373/sub-432373_ses-817048539_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:37:52,691 [    INFO] [27/43] sub-416366/sub-416366_ses-775204389_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:37:53,399 [    INFO] [28/43] sub-416366/sub-416366_ses-774663713_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:37:55,536 [    INFO] [29/43] sub-416366/sub-416366_ses-768476976_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:37:55,853 [    INFO] [30/43] sub-439895/sub-439895_ses-831155306_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:37:56,774 [    INFO] [31/43] sub-439895/sub-439895_ses-828804932_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:37:57,191 [    INFO] [32/43] sub-416366/sub-416366_ses-775841272_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:38:51,927 [    INFO] [33/43] sub-439895/sub-439895_ses-826834709_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:38:55,038 [    INFO] [34/43] sub-439900/sub-439900_ses-835970284_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:38:55,379 [    INFO] [35/43] sub-439900/sub-439900_ses-835537233_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:38:57,033 [    INFO] [36/43] sub-439900/sub-439900_ses-833173749_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:38:58,975 [    INFO] [37/43] sub-433242/sub-433242_ses-826788987_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:38:59,268 [    INFO] [38/43] sub-433242/sub-433242_ses-826156469_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:39:00,129 [    INFO] [39/43] sub-433242/sub-433242_ses-829248349_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:39:00,793 [    INFO] [40/43] sub-438384/sub-438384_ses-835345797_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:39:54,214 [    INFO] [41/43] sub-438384/sub-438384_ses-836324839_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:39:55,955 [    INFO] [42/43] sub-438384/sub-438384_ses-834399858_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:39:58,079 [    INFO] [43/43] sub-438384/sub-438384_ses-835799383_behavior+image+ophys.nwb: 1 issue
+2026-12-13 03:39:59,385 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 86
+By severity:
+  WARNING: 43
+  INFO: 43
+By validator:
+  dandi: 43
+  nwbinspector: 43
+By standard:
+  DANDI-LAYOUT: 43
+  N/A: 43
+2026-12-13 03:39:59,386 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-03.33.20Z-4090.log
+2026-12-13 03:40:00,016 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-03.40.00Z-15624.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
